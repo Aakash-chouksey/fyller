@@ -1,0 +1,21 @@
+[package]
+name = "fileguard"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4", features = ["derive"] }
+serde = { version = "1", features = ["derive"] }
+serde_yaml = "0.9"
+serde_json = "1"
+chrono = "0.4"
+walkdir = "2"
+regex = "1"
+dirs = "5"
+indicatif = "0.17"
+colored = "2"
+
+[profile.release]
+strip = true
+lto = true
+codegen-units = 1
